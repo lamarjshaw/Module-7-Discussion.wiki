@@ -60,9 +60,13 @@ Overall, I think that location-based services and networking form the backbone o
 References
 
 Altamira. (2023). 5 hot ideas for location-based apps. Altamira. https://www.altamira.ai/blog/5-hot-ideas-for-location-based-apps/
-Android Developers. (2025). Build location-aware apps. https://developer.android.com/training/location
-Gizmodo. (2018). How location tracking actually works on your smartphone. https://gizmodo.com/how-location-tracking-actually-works-on-your-smartphone-1828356441
-MindK. (2022). How to build a geolocation app: Features, tech stack, and cost. https://www.mindk.com/blog/build-a-geolocation-app/
-MIT App Inventor. (2025). Where’s my car?. https://appinventor.mit.edu/explore/ai2/android-wheres-my-car
-what3words. (2023). About us. https://what3words.com/about-us
 
+Android Developers. (2025). Build location-aware apps. https://developer.android.com/training/location
+
+Gizmodo. (2018). How location tracking actually works on your smartphone. https://gizmodo.com/how-location-tracking-actually-works-on-your-smartphone-1828356441
+
+MindK. (2022). How to build a geolocation app: Features, tech stack, and cost. https://www.mindk.com/blog/build-a-geolocation-app/
+
+MIT App Inventor. (2025). Where’s my car?. https://appinventor.mit.edu/explore/ai2/android-wheres-my-car
+
+what3words. (2023). About us. https://what3words.com/about-us
